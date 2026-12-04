@@ -40,4 +40,7 @@ generated quantities {
   real gamma = beta_P/beta_T;
   real Fstar = exp((1 + gamma) * alpha) / (24 * pow(Lbaseline, gamma));
   
+  array[N] real log_day_pred = normal_rng(alpha + beta_T * log(DH) + beta_P * log(Llight), sigma);
+  array[N] real day_pred = exp(log_day_pred);
+  
 }
