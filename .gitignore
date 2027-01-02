@@ -16,4 +16,5 @@
 *.blg
 
 notposting/
+refs/bibfiles/bits
 .Rproj.user
